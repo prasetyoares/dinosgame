@@ -1,0 +1,6 @@
+{
+  "name": "Jurassic Streets",
+  "description": "A 90s arcade-style 2.5D side-scrolling beat 'em up inspired by Cadillacs and Dinosaurs, playable on desktop and mobile landscape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
